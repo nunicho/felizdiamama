@@ -1,5 +1,5 @@
 import { Container, Row, Col } from "react-bootstrap";
-import AboutImage from "../../../assets/images/Cin.jpeg";
+import AboutImage from "../../../assets/images/cin.jpeg";
 import SectionTitle from "../../1-Common/SectionTitle/SectionTitle";
 
 const About = () => {
